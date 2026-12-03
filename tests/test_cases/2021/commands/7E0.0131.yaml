@@ -1,0 +1,8 @@
+command_id: 7E0.0131
+test_cases:
+- expected_values:
+    CLR_DIST: 251
+  response: 7E804413100FB
+- expected_values:
+    CLR_DIST: 252
+  response: 7E804413100FC

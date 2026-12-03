@@ -1,0 +1,17 @@
+command_id: 746.7B0.222613|fc=1
+test_cases:
+- expected_values:
+    KAROQ_CABIN_T: 0
+  response: 7B0056226130000
+- expected_values:
+    KAROQ_CABIN_T: 27.1
+  response: 7B005622613010F
+- expected_values:
+    KAROQ_CABIN_T: 29.9
+  response: 7B005622613012B
+- expected_values:
+    KAROQ_CABIN_T: 30.4
+  response: 7B0056226130130
+- expected_values:
+    KAROQ_CABIN_T: 32.1
+  response: 7B0056226130141

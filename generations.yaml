@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Škoda_Karoq"
+
+generations:
+  - name: "First Generation (NU7)"
+    start_year: 2017
+    end_year: null
+    description: "Compact crossover on the Volkswagen Group's MQB A1 platform, shared with the SEAT Ateca. TSI gasoline and TDI diesel engines with manual or DSG gearboxes, front- or all-wheel drive."

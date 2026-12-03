@@ -1,0 +1,14 @@
+command_id: 710.77A.222A07|fc=1
+test_cases:
+- expected_values:
+    KAROQ_BAT_V_2A07: 12.267
+  response: 77A05622A07204B
+- expected_values:
+    KAROQ_BAT_V_2A07: 12.444
+  response: 77A05622A0720FC
+- expected_values:
+    KAROQ_BAT_V_2A07: 12.454
+  response: 77A05622A072106
+- expected_values:
+    KAROQ_BAT_V_2A07: 13.268
+  response: 77A05622A072434

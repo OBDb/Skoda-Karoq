@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221139
+test_cases:
+- expected_values:
+    KAROQ_MEAN_INJ_QUANTITY: 149.62
+  response: 7E8056211393A72
+- expected_values:
+    KAROQ_MEAN_INJ_QUANTITY: 155.51
+  response: 7E8056211393CBF
+- expected_values:
+    KAROQ_MEAN_INJ_QUANTITY: 158.88
+  response: 7E8056211393E10

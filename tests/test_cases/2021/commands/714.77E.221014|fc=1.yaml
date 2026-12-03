@@ -1,0 +1,23 @@
+command_id: 714.77E.221014|fc=1
+test_cases:
+- expected_values:
+    KAROQ_AAT: 26.5
+  response: '77E0462101499'
+- expected_values:
+    KAROQ_AAT: 27
+  response: 77E046210149A
+- expected_values:
+    KAROQ_AAT: 27.5
+  response: 77E046210149B
+- expected_values:
+    KAROQ_AAT: 28
+  response: 77E046210149C
+- expected_values:
+    KAROQ_AAT: 38.5
+  response: 77E04621014B1
+- expected_values:
+    KAROQ_AAT: 41.5
+  response: 77E04621014B7
+- expected_values:
+    KAROQ_AAT: 42
+  response: 77E04621014B8
