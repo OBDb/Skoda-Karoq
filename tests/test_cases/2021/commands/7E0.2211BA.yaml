@@ -1,0 +1,14 @@
+command_id: 7E0.2211BA
+test_cases:
+- expected_values:
+    KAROQ_OIL_LVL: 1.8
+  response: 7E8056211BA1194
+- expected_values:
+    KAROQ_OIL_LVL: 5.728
+  response: 7E8056211BA37F0
+- expected_values:
+    KAROQ_OIL_LVL: 6.2464
+  response: 7E8056211BA3D00
+- expected_values:
+    KAROQ_OIL_LVL: 6.5292
+  response: 7E8056211BA3FC3

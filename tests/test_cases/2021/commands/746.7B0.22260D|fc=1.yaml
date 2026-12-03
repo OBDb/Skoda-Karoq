@@ -1,0 +1,29 @@
+command_id: 746.7B0.22260D|fc=1
+test_cases:
+- expected_values:
+    KAROQ_CLIMATE_FR_R_DEFL_T: 22.33333
+  response: 7B00462260D43
+- expected_values:
+    KAROQ_CLIMATE_FR_R_DEFL_T: 23.33333
+  response: 7B00462260D46
+- expected_values:
+    KAROQ_CLIMATE_FR_R_DEFL_T: 24.66667
+  response: 7B00462260D4A
+- expected_values:
+    KAROQ_CLIMATE_FR_R_DEFL_T: 26.33333
+  response: 7B00462260D4F
+- expected_values:
+    KAROQ_CLIMATE_FR_R_DEFL_T: 28
+  response: 7B00462260D54
+- expected_values:
+    KAROQ_CLIMATE_FR_R_DEFL_T: 28.33333
+  response: 7B00462260D55
+- expected_values:
+    KAROQ_CLIMATE_FR_R_DEFL_T: 29
+  response: 7B00462260D57
+- expected_values:
+    KAROQ_CLIMATE_FR_R_DEFL_T: 29.33333
+  response: 7B00462260D58
+- expected_values:
+    KAROQ_CLIMATE_FR_R_DEFL_T: 30
+  response: 7B00462260D5A

@@ -1,0 +1,17 @@
+command_id: 746.7B0.222607|fc=1
+test_cases:
+- expected_values:
+    KAROQ_CLIMATE_RAD_FAN_CMD_DUTY: 0
+  response: 7B00462260700
+- expected_values:
+    KAROQ_CLIMATE_RAD_FAN_CMD_DUTY: 36
+  response: 7B0046226075A
+- expected_values:
+    KAROQ_CLIMATE_RAD_FAN_CMD_DUTY: 55.6
+  response: 7B0046226078B
+- expected_values:
+    KAROQ_CLIMATE_RAD_FAN_CMD_DUTY: 62
+  response: 7B0046226079B
+- expected_values:
+    KAROQ_CLIMATE_RAD_FAN_CMD_DUTY: 66.8
+  response: 7B004622607A7
